@@ -16,10 +16,10 @@
 <!-- GITHUB-STATS:START -->
 <p align="center">
   <a href="https://github.com/Souma-Kazuya">
-    <img src="https://img.shields.io/badge/Current_Streak-0_days-ff6b35?style=for-the-badge&logo=github&logoColor=white" alt="Current Streak: 0 days" />
+    <img src="https://img.shields.io/badge/Current_Streak-2_days-ff6b35?style=for-the-badge&logo=github&logoColor=white" alt="Current Streak: 2 days" />
   </a>
   <a href="https://github.com/Souma-Kazuya">
-    <img src="https://img.shields.io/badge/Total_Commits-0-2ea44f?style=for-the-badge&logo=git&logoColor=white" alt="Total Commits: 0" />
+    <img src="https://img.shields.io/badge/Total_Commits-148-2ea44f?style=for-the-badge&logo=git&logoColor=white" alt="Total Commits: 148" />
   </a>
 </p>
 <!-- GITHUB-STATS:END -->
