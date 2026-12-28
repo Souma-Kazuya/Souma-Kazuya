@@ -16,26 +16,28 @@
 <p align="center">
   <a href="https://github.com/Souma-Kazuya">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=default" />
-      <img src="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" alt="Souma-Kazuya's GitHub Stats" height="175" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Souma-Kazuya&amp;theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Souma-Kazuya&amp;theme=github" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Souma-Kazuya&amp;theme=github_dark" alt="Souma-Kazuya's GitHub Stats" height="200" />
     </picture>
   </a>
   <a href="https://github.com/Souma-Kazuya">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=default&amp;hide_border=true&amp;cache_seconds=86400" />
-      <img src="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" alt="Souma-Kazuya's GitHub Streak" height="175" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Souma-Kazuya&amp;theme=github_dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Souma-Kazuya&amp;theme=github" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Souma-Kazuya&amp;theme=github_dark" alt="Top Languages" height="200" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Souma-Kazuya&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Souma-Kazuya&amp;layout=compact&amp;hide_border=true&amp;theme=default" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souma-Kazuya&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" alt="Top Languages" />
-  </picture>
+  <a href="https://github.com/Souma-Kazuya">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=default&amp;hide_border=true&amp;cache_seconds=86400" />
+      <img src="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" alt="Souma-Kazuya's GitHub Streak" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
