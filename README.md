@@ -18,14 +18,14 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=default" />
-      <img src="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" alt="Souma-Kazuya's GitHub Stats" width="49%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Souma-Kazuya&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" alt="Souma-Kazuya's GitHub Stats" height="175" />
     </picture>
   </a>
   <a href="https://github.com/Souma-Kazuya">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" />
       <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=default&amp;hide_border=true&amp;cache_seconds=86400" />
-      <img src="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" alt="Souma-Kazuya's GitHub Streak" width="49%" />
+      <img src="https://streak-stats.demolab.com/?user=Souma-Kazuya&amp;theme=github-dark-blue&amp;hide_border=true&amp;cache_seconds=86400" alt="Souma-Kazuya's GitHub Streak" height="175" />
     </picture>
   </a>
 </p>
