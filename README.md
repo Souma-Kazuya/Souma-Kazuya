@@ -1,7 +1,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="Developer waving" height="30" width="30" /> I'm Shubhankar Sunil Kulkarni</h1>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/81/fc/3a/81fc3ac22ec58f03deab08c9dc74813e.jpg" alt="Banner" width="100%" />
+  <img src="./assets/banner.gif" alt="Banner" width="100%" />
 </p>
 
 ## 📌 About Me
